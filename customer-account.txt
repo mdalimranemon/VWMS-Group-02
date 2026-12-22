@@ -1,0 +1,8 @@
+Role: Customer
+Member: Md. Al Imran Emon
+
+US-11: Create an account
+Description: Customer enters name, email, phone number and password.
+
+US-12: Log in to my account
+Description: The system validates the login information.
