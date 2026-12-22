@@ -1,0 +1,11 @@
+Role: Customer
+Member: Md. Al Imran Emon
+
+US-17: Track the status of my booked service
+Description: Customer can view the status of a booked service.
+
+US-19: Make a payment for my car service
+Description: Customer can view and pay the total cost.
+
+US-20: Rate and provide feedback on a completed service
+Description: Customer can rate a completed service.

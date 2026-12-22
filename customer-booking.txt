@@ -1,0 +1,17 @@
+Role: Customer
+Member: Md. Al Imran Emon
+
+US-13: View available car services
+Description: The system displays all available services.
+
+US-14: Add my vehicle information
+Description: Customer enters vehicle brand, model, year and registration number.
+
+US-15: Book a car service
+Description: Customer selects an available service.
+
+US-16: View my service bookings
+Description: Customer views all current and previous bookings.
+
+US-18: Cancel or reschedule my service booking
+Description: Customer can cancel a booking before the service begins.
